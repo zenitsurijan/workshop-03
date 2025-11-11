@@ -1,0 +1,14 @@
+E:\Task4\bin\Debug\net9.0\Task4.exe
+E:\Task4\bin\Debug\net9.0\Task4.deps.json
+E:\Task4\bin\Debug\net9.0\Task4.runtimeconfig.json
+E:\Task4\bin\Debug\net9.0\Task4.dll
+E:\Task4\bin\Debug\net9.0\Task4.pdb
+E:\Task4\obj\Debug\net9.0\Task4.GeneratedMSBuildEditorConfig.editorconfig
+E:\Task4\obj\Debug\net9.0\Task4.AssemblyInfoInputs.cache
+E:\Task4\obj\Debug\net9.0\Task4.AssemblyInfo.cs
+E:\Task4\obj\Debug\net9.0\Task4.csproj.CoreCompileInputs.cache
+E:\Task4\obj\Debug\net9.0\Task4.dll
+E:\Task4\obj\Debug\net9.0\refint\Task4.dll
+E:\Task4\obj\Debug\net9.0\Task4.pdb
+E:\Task4\obj\Debug\net9.0\Task4.genruntimeconfig.cache
+E:\Task4\obj\Debug\net9.0\ref\Task4.dll
